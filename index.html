@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo list</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="app-header">
+      <div class="brand">
+        <div class="logo">TD</div>
+        <div>
+          <h1>Todo list</h1>
+          <p class="lead">Fast, simple, and distraction-free. (Press Enter to add)</p>
+        </div>
+      </div>
+      <div class="right">
+        <button class="btn" id="todayBtn" title="Add a sample task">+ Quick Add</button>
+      </div>
+    </header>
+
+    <main class="card" role="application" aria-labelledby="app-title">
+      <div class="input-row">
+        <input id="newTask" class="new-task" placeholder="What do you want to get done today?" aria-label="New task" />
+        <button id="addBtn" class="btn">Add</button>
+      </div>
+
+      <section class="list" id="list" aria-live="polite"></section>
+
+      <div class="toolbar">
+        <div class="filters" role="tablist" aria-label="Filter tasks">
+          <button class="filter active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter" data-filter="active" role="tab">Active</button>
+          <button class="filter" data-filter="completed" role="tab">Completed</button>
+        </div>
+
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="muted" id="count">0 items</div>
+          <button class="btn ghost" id="clearCompleted">Clear completed</button>
+        </div>
+      </div>
+    </main>
+
+    <footer style="margin-top:14px;color:var(--muted);font-size:13px;text-align:center">
+      Tip: Drag tasks to reorder • Double-click a task to edit
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
